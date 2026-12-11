@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Gemini Bridge</string>
+    <string name="a11y_service_label">Gemini Bridge Live 자동 클릭</string>
+    <string name="a11y_service_description">안경 버튼을 눌렀을 때 Gemini 앱의 Live 시작/종료 버튼을 자동으로 누릅니다.</string>
+    <string name="quick_live">Gemini Live</string>
+    <string name="quick_translate">실시간 번역</string>
+    <string name="quick_phone_photo">찍어서 묻기</string>
+    <string name="quick_phone_photo_long">폰으로 찍어 Gemini 에 묻기</string>
+</resources>

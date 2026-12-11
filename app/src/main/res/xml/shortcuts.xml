@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="phone_photo"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_photo"
+        android:shortcutShortLabel="@string/quick_phone_photo"
+        android:shortcutLongLabel="@string/quick_phone_photo_long">
+        <intent
+            android:action="app.geminibridge.QUICK"
+            android:targetPackage="app.geminibridge"
+            android:targetClass="app.geminibridge.shortcut.QuickActionActivity">
+            <extra android:name="quick" android:value="phone_photo" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="translate"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_translate"
+        android:shortcutShortLabel="@string/quick_translate"
+        android:shortcutLongLabel="@string/quick_translate">
+        <intent
+            android:action="app.geminibridge.QUICK"
+            android:targetPackage="app.geminibridge"
+            android:targetClass="app.geminibridge.shortcut.QuickActionActivity">
+            <extra android:name="quick" android:value="translate" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="live"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_live"
+        android:shortcutShortLabel="@string/quick_live"
+        android:shortcutLongLabel="@string/quick_live">
+        <intent
+            android:action="app.geminibridge.QUICK"
+            android:targetPackage="app.geminibridge"
+            android:targetClass="app.geminibridge.shortcut.QuickActionActivity">
+            <extra android:name="quick" android:value="live" />
+        </intent>
+    </shortcut>
+</shortcuts>

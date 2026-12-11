@@ -1,0 +1,12 @@
+reference/
+build/
+app/build/
+.gradle/
+.kotlin/
+local.properties
+*.aar
+.idea/
+*.iml
+.DS_Store
+.superpowers/
+docs/superpowers/plans/2026-12-09-gemini-bridge.md
